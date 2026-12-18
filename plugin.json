@@ -1,0 +1,17 @@
+{
+  "name": "sql-mysql-innodb-performance",
+  "displayName": "MySQL InnoDB Buffer Pool, Index, and Lock Contention Tuning (Tối ưu Hiệu năng MySQL InnoDB Buffer Pool, Chỉ mục và Khóa)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sql-mysql-innodb-performance",
+  "homepage": "https://github.com/vbc-official",
+  "description": "MySQL InnoDB Buffer Pool, Index, and Lock Contention Tuning | Tối ưu Hiệu năng MySQL InnoDB Buffer Pool, Chỉ mục và Khóa - Tinh chỉnh tải MySQL 8.0+ InnoDB bằng cách định cỡ buffer",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sql-mysql-innodb-performance (Tối ưu Hiệu năng MySQL InnoDB Buffer Pool, Chỉ mục và Khóa) to my current task",
+    "Validate inputs and checklist for sql-mysql-innodb-performance"
+  ]
+}
